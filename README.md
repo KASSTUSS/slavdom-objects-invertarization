@@ -1,0 +1,1 @@
+# slavdom-objects-invertarization
